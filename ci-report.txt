@@ -1,22 +1,15 @@
 === ASSEMBLE ===
 > Task :app:compileDebugKotlin FAILED
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/navigation/NavGraph.kt:48:30 Argument type mismatch: actual type is 'kotlin.Function2<kotlin.String, ERROR CLASS: Cannot infer type for parameter <unused var>, kotlin.Unit>', but 'kotlin.Function1<kotlin.String, kotlin.Unit>' was expected.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/navigation/NavGraph.kt:48:39 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/caja/CajaScreen.kt:123:53 Overload resolution ambiguity between candidates:
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/impresora/ImpresoraScreen.kt:593:36 Unresolved reference 'Add'.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:172:37 None of the following candidates is applicable:
+e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 2m 49s
+BUILD FAILED in 3m 8s
 EXIT=1
 === TESTS ===
+e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
+e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
 > Task :app:compileDebugKotlin FAILED
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/navigation/NavGraph.kt:48:30 Argument type mismatch: actual type is 'kotlin.Function2<kotlin.String, ERROR CLASS: Cannot infer type for parameter <unused var>, kotlin.Unit>', but 'kotlin.Function1<kotlin.String, kotlin.Unit>' was expected.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/navigation/NavGraph.kt:48:39 Cannot infer type for this parameter. Please specify it explicitly.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/caja/CajaScreen.kt:123:53 Overload resolution ambiguity between candidates:
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/impresora/ImpresoraScreen.kt:593:36 Unresolved reference 'Add'.
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:172:37 None of the following candidates is applicable:
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 17s
+BUILD FAILED in 25s
 EXIT=1

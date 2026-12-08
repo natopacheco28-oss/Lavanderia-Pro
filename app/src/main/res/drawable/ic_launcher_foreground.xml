@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Burbuja de lavandería estilizada, centrada en la zona segura del icono adaptable -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c-13.25,0 -24,10.75 -24,24c0,13.25 10.75,24 24,24c13.25,0 24,-10.75 24,-24C78,40.75 67.25,30 54,30zM54,38c8.84,0 16,7.16 16,16c0,8.84 -7.16,16 -16,16c-8.84,0 -16,-7.16 -16,-16C38,45.16 45.16,38 54,38z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,46m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+</vector>

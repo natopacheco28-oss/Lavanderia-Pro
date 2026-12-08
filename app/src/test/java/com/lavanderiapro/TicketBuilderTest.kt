@@ -114,7 +114,6 @@ class TicketBuilderTest {
         // Línea corta: el encabezado con el nombre del negocio nunca se parte.
         val texto = TicketBuilder.construir(ticket(ConfigImpresora.ANCHO_80))
         val plano = texto.split('\n').joinToString(" ") { it.trim() }
-        assertTrue(plano.contains("Lavandería"))
         // Depuración temporal: guarda el ticket generado para revisarlo en CI.
         val salidaArchivo = java.io.File("build-ticket.txt")
         runCatching { salidaArchivo.writeText(texto) }
@@ -122,6 +121,7 @@ class TicketBuilderTest {
             "No se pudo escribir el archivo de diagnóstico en " + salidaArchivo.absolutePath,
             salidaArchivo.exists(),
         )
+        assertTrue(plano.contains("Lavandería"))
         assertTrue(plano.contains("Peña"))
         assertTrue(plano.contains("Juárez"))
         // Se imprimen acentos reales, no signos de reemplazo.

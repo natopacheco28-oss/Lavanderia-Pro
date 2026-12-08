@@ -6,9 +6,12 @@ plugins {
 }
 
 // Versión centralizada: se sube en cada modificación (V1.0.0 → V1.0.1 → …).
-val propiedadesVersion = java.util.Properties().apply {
+val propiedadesVersion = java.util.Properties()
+run {
     val archivo = rootProject.file("version.properties")
-    if (archivo.exists()) archivo.inputStream().use { load(it) }
+    if (archivo.exists()) {
+        archivo.inputStream().use { entrada -> propiedadesVersion.load(entrada) }
+    }
 }
 val versionLavanderia: String = propiedadesVersion.getProperty("versionName", "1.0.0")
 val codigoVersion: Int = propiedadesVersion.getProperty("versionCode", "1").toInt()

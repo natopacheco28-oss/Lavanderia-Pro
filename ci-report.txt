@@ -1,5 +1,5 @@
 === ASSEMBLE ===
-BUILD SUCCESSFUL in 2m 45s
+BUILD SUCCESSFUL in 3m 24s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
@@ -26,5 +26,5 @@ app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTes
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 17s
+BUILD FAILED in 22s
 EXIT=1

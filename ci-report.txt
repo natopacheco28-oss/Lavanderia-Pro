@@ -1,13 +1,10 @@
 === ASSEMBLE ===
-> Task :app:compileDebugKotlin FAILED
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
-FAILURE: Build failed with an exception.
-* What went wrong:
-BUILD FAILED in 2m 17s
-EXIT=1
+BUILD SUCCESSFUL in 2m 51s
+35 actionable tasks: 35 executed
+EXIT=0
 === TESTS ===
-> Task :app:compileDebugKotlin FAILED
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
+12 tests completed, 1 failed
+> Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
 BUILD FAILED in 16s

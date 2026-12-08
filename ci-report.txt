@@ -1,10 +1,19 @@
 === ASSEMBLE ===
-BUILD SUCCESSFUL in 3m 13s
+e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
+    1. Kotlin compile daemon is ready
+e: The daemon has terminated unexpectedly on startup attempt #2 with error code: 0. The daemon process output:
+    1. Kotlin compile daemon is ready
+Problems may have occurred during auto-selection of GC. The preferred GC is Parallel GC.
+If the problems persist, try adding the JVM option to the Kotlin daemon JVM arguments: -XX:-UseParallelGC.
+GC auto-selection logic is disabled temporary for the next daemon startup.
+
+> Task :app:mergeExtDexDebug
+--
+BUILD SUCCESSFUL in 3m 34s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
 --- TICKET GENERADO ---
-(sin archivo)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="rechazaValoresInvalidos" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="redondeaADosDecimales" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="formatoUsaMilesYCentavos" classname="com.lavanderiapro.MonedaTest"
@@ -28,5 +37,5 @@ app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTes
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 19s
+BUILD FAILED in 21s
 EXIT=1

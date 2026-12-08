@@ -115,6 +115,8 @@ class TicketBuilderTest {
         val texto = TicketBuilder.construir(ticket(ConfigImpresora.ANCHO_80))
         val plano = texto.split('\n').joinToString(" ") { it.trim() }
         assertTrue(plano.contains("Lavandería"))
+        // Depuración: se imprime el texto real del ticket (queda en el reporte de CI).
+        println("TICKET>>>\n" + texto + "\n<<<TICKET")
         assertTrue(plano.contains("Peña"))
         assertTrue(plano.contains("Juárez"))
         // Se imprimen acentos reales, no signos de reemplazo.

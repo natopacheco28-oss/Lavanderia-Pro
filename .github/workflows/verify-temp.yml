@@ -31,6 +31,7 @@ jobs:
             echo "=== ASSEMBLE ==="
             grep -E -A6 "^(e: )|FAILURE|BUILD |EXIT=|> Task .* FAILED" /tmp/build.log | head -200
             echo "=== TESTS ==="
+            grep -m1 -A40 "TICKET>>>" /tmp/test.log || true
             grep -o 'testcase name="[^"]*" classname="[^"]*"' app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -20
             grep -A6 "<failure" app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -40
             grep -E "^(e: |FAILURE|BUILD |EXIT=)|What went wrong|tests? (completed|failed)|> Task .* FAILED" /tmp/test.log | head -60

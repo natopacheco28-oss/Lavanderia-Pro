@@ -1,8 +1,10 @@
 === ASSEMBLE ===
-BUILD SUCCESSFUL in 3m 24s
+BUILD SUCCESSFUL in 3m 13s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
+--- TICKET GENERADO ---
+(sin archivo)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="rechazaValoresInvalidos" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="redondeaADosDecimales" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="formatoUsaMilesYCentavos" classname="com.lavanderiapro.MonedaTest"
@@ -26,5 +28,5 @@ app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTes
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 22s
+BUILD FAILED in 19s
 EXIT=1

@@ -1,5 +1,5 @@
 === ASSEMBLE ===
-BUILD SUCCESSFUL in 2m 39s
+BUILD SUCCESSFUL in 2m 45s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
@@ -19,12 +19,12 @@ app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTes
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.fail(Assert.java:87)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:42)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:53)
-app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at com.lavanderiapro.TicketBuilderTest.acentosYEnieSeConservanEnElTextoDelTicket(TicketBuilderTest.kt:115)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at com.lavanderiapro.TicketBuilderTest.acentosYEnieSeConservanEnElTextoDelTicket(TicketBuilderTest.kt:117)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 12 tests completed, 1 failed
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 16s
+BUILD FAILED in 17s
 EXIT=1

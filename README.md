@@ -17,6 +17,16 @@ Pestaña **Actions → Compilar APK → última ejecución verde → artefacto
 La versión vive en `version.properties` (`versionName` y `versionCode`) y el APK
 sale con el nombre `LavanderiaPro-V1.0.0-debug.apk`.
 
+### Regla de versionado
+
+Cada modificación sube la versión y **cada entrega se compila**:
+
+| Modificación | versionName | versionCode | Artefacto |
+|---|---|---|---|
+| Primera (migración a Compose) | 1.0.0 | 1 | `Lavanderia Pro V1.0.0` |
+| Siguiente | 1.0.1 | 2 | `Lavanderia Pro V1.0.1` |
+| … | … | … | … |
+
 > ⚠️ El APK de este flujo usa firma de depuración. Antes de usarlo con datos reales
 > hay que configurar una firma fija (ver más abajo): si cambia la firma, Android
 > obliga a desinstalar y se borran las órdenes guardadas.

@@ -116,7 +116,12 @@ class TicketBuilderTest {
         val plano = texto.split('\n').joinToString(" ") { it.trim() }
         assertTrue(plano.contains("Lavandería"))
         // Depuración temporal: guarda el ticket generado para revisarlo en CI.
-        runCatching { java.io.File("build-ticket.txt").writeText(texto) }
+        val salidaArchivo = java.io.File("build-ticket.txt")
+        runCatching { salidaArchivo.writeText(texto) }
+        assertTrue(
+            "No se pudo escribir el archivo de diagnóstico en " + salidaArchivo.absolutePath,
+            salidaArchivo.exists(),
+        )
         assertTrue(plano.contains("Peña"))
         assertTrue(plano.contains("Juárez"))
         // Se imprimen acentos reales, no signos de reemplazo.

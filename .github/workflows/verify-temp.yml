@@ -32,7 +32,7 @@ jobs:
             grep -E -A6 "^(e: )|FAILURE|BUILD |EXIT=|> Task .* FAILED" /tmp/build.log | head -200
             echo "=== TESTS ==="
             echo "--- TICKET GENERADO ---"
-            cat app/build-ticket.txt 2>/dev/null || cat build-ticket.txt 2>/dev/null || echo "(sin archivo)"
+            find /home/runner/work -name "build-ticket.txt" -exec sh -c 'echo "== {}"; cat "{}"' \; 2>/dev/null || echo "(sin archivo)"
             grep -o 'testcase name="[^"]*" classname="[^"]*"' app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -20
             grep -A6 "<failure" app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -40
             grep -E "^(e: |FAILURE|BUILD |EXIT=)|What went wrong|tests? (completed|failed)|> Task .* FAILED" /tmp/test.log | head -60

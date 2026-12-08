@@ -265,10 +265,12 @@ class FlujoOrdenesTest {
         assertEquals(0x1B.toByte(), bytes[0])
         assertEquals(0x40.toByte(), bytes[1])
         assertTrue(bytes.toList().contains(0x1D.toByte()))
-        // Se usa CP850 para acentos y ñ.
+        // Se usa CP850 para acentos y ñ: el nombre del negocio va en mayúsculas.
         val comoTexto = String(bytes, java.nio.charset.Charset.forName("Cp850"))
-        assertTrue(comoTexto.contains("Lavandería"))
+        assertTrue(comoTexto.contains("LAVANDERÍA"))
         assertTrue(comoTexto.contains("Gracias"))
+        // Dos copias: el folio aparece dos veces en el flujo enviado.
+        assertEquals(2, comoTexto.windowed(6).count { it == "Folio:" })
     }
 
     @Test

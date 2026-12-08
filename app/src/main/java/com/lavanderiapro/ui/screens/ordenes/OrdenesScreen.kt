@@ -167,11 +167,9 @@ private fun ChipFiltro(
             selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
             selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
             selectedLeadingIconColor = MaterialTheme.colorScheme.primary,
-            selectedTrailingIconColor = MaterialTheme.colorScheme.primary,
             containerColor = MaterialTheme.colorScheme.surfaceVariant,
             labelColor = BpTextSecondary,
             leadingIconColor = BpTextSecondary,
-            trailingIconColor = BpTextSecondary,
         ),
     )
 }

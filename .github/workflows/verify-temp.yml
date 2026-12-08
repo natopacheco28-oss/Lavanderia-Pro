@@ -29,7 +29,7 @@ jobs:
           echo "EXIT=$?" >> /tmp/test.log
           {
             echo "=== ASSEMBLE ==="
-            grep -E "^(e: |w: .*error|FAILURE|BUILD |EXIT=)|What went wrong|> Task .* FAILED|Could not|error:" /tmp/build.log | head -120
+            grep -E -A6 "^(e: )|FAILURE|BUILD |EXIT=|> Task .* FAILED" /tmp/build.log | head -200
             echo "=== TESTS ==="
             grep -E "^(e: |FAILURE|BUILD |EXIT=)|What went wrong|tests? (completed|failed)|> Task .* FAILED" /tmp/test.log | head -60
           } > /tmp/report.txt

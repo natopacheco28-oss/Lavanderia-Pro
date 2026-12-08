@@ -1,0 +1,26 @@
+name: Verificar compilación (temporal)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: "17" }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.9" }
+      - name: test
+        run: |
+          set +e
+          gradle testDebugUnitTest --no-daemon > /tmp/test.log 2>&1
+          {
+            grep -E "^(e: )|FAILED|tests? completed" /tmp/test.log | head -40
+            grep -B2 -A8 "<failure" app/build/test-results/testDebugUnitTest/*.xml 2>/dev/null | head -80
+          } > ci-report.txt
+          git config user.email "ci@local"; git config user.name "CI"
+          git add -f ci-report.txt
+          git commit -m "CI: reporte [skip ci]" || true
+          git push origin HEAD:arena/5f7ea237-lavanderia-pro || true
+          cat ci-report.txt

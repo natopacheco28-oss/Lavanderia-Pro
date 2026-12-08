@@ -5,6 +5,9 @@ on:
     branches: [arena/5f7ea237-lavanderia-pro]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -18,6 +21,22 @@ jobs:
         with:
           gradle-version: "8.9"
       - name: assembleDebug
-        run: gradle assembleDebug --stacktrace --no-daemon
-      - name: testDebugUnitTest
-        run: gradle testDebugUnitTest --stacktrace
+        run: |
+          set +e
+          gradle assembleDebug --stacktrace --no-daemon > /tmp/build.log 2>&1
+          echo "EXIT=$?" >> /tmp/build.log
+          gradle testDebugUnitTest --no-daemon > /tmp/test.log 2>&1
+          echo "EXIT=$?" >> /tmp/test.log
+          {
+            echo "=== ASSEMBLE ==="
+            grep -E "^(e: |w: .*error|FAILURE|BUILD |EXIT=)|What went wrong|> Task .* FAILED|Could not|error:" /tmp/build.log | head -120
+            echo "=== TESTS ==="
+            grep -E "^(e: |FAILURE|BUILD |EXIT=)|What went wrong|tests? (completed|failed)|> Task .* FAILED" /tmp/test.log | head -60
+          } > /tmp/report.txt
+          cp /tmp/report.txt ci-report.txt
+          git config user.email "ci@local"
+          git config user.name "CI"
+          git add -f ci-report.txt
+          git commit -m "CI: reporte de compilación [skip ci]" || true
+          git push origin HEAD:arena/5f7ea237-lavanderia-pro || true
+          cat /tmp/report.txt

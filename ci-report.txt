@@ -3,13 +3,12 @@
 e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 3m 8s
+BUILD FAILED in 2m 17s
 EXIT=1
 === TESTS ===
-e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
 > Task :app:compileDebugKotlin FAILED
+e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/src/main/java/com/lavanderiapro/ui/screens/ordenes/OrdenesScreen.kt:166:37 None of the following candidates is applicable:
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 25s
+BUILD FAILED in 16s
 EXIT=1

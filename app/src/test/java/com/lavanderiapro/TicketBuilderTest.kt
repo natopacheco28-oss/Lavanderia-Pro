@@ -111,9 +111,13 @@ class TicketBuilderTest {
 
     @Test
     fun acentosYEnieSeConservanEnElTextoDelTicket() {
-        val texto = TicketBuilder.construir(ticket())
-        assertTrue(texto.contains("Lavandería"))
-        assertTrue(texto.contains("Peña"))
-        assertTrue(texto.contains("Juárez"))
+        // Línea corta: el encabezado con el nombre del negocio nunca se parte.
+        val texto = TicketBuilder.construir(ticket(ConfigImpresora.ANCHO_80))
+        val plano = texto.split('\n').joinToString(" ") { it.trim() }
+        assertTrue(plano.contains("Lavandería"))
+        assertTrue(plano.contains("Peña"))
+        assertTrue(plano.contains("Juárez"))
+        // Se imprimen acentos reales, no signos de reemplazo.
+        assertFalse(texto.contains('\uFFFD'))
     }
 }

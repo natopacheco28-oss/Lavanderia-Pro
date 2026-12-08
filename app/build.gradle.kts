@@ -5,8 +5,10 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+import java.util.Properties
+
 // Versión centralizada: se sube en cada modificación (V1.0.0 → V1.0.1 → …).
-val propiedadesVersion = java.util.Properties()
+val propiedadesVersion = Properties()
 run {
     val archivo = rootProject.file("version.properties")
     if (archivo.exists()) {

@@ -12,3 +12,7 @@ captures/
 *.keystore
 *.jks
 .DS_Store
+
+# Reportes temporales de CI
+ci-report.txt
+build-ticket.txt

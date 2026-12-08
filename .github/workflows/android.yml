@@ -26,10 +26,17 @@ jobs:
           gradle-version: "8.9"
 
       - name: Compilar APK de depuración
-        run: gradle assembleDebug --stacktrace
+        run: gradle assembleDebug
 
-      - name: Ejecutar pruebas unitarias
-        run: gradle testDebugUnitTest --stacktrace
+      - name: Ejecutar pruebas unitarias (formato de ticket y moneda)
+        run: gradle testDebugUnitTest
+
+      - name: Publicar reporte de pruebas
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reporte-pruebas
+          path: app/build/reports/tests/testDebugUnitTest
 
       - uses: actions/upload-artifact@v4
         if: always()

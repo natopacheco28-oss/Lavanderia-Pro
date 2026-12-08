@@ -79,7 +79,7 @@ fun OrdenCard(
             )
             when {
                 orden.estado == EstadoOrden.CANCELADA -> Text(
-                    text = "Devuelto",
+                    text = "Cancelada · devuelto",
                     style = MaterialTheme.typography.labelMedium,
                     color = BpErrorRed,
                 )

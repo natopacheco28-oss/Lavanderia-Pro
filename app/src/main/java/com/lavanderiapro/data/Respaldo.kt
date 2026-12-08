@@ -25,7 +25,7 @@ class Respaldo(private val context: Context, private val db: Db) {
         if (!origen.exists()) error("No se encontró la base de datos")
         // Copia consistente: se cierra la conexión antes de copiar.
         db.close()
-        val salida: OutputStream = context.contentResolver.openOutputStream(destino, "wt")
+        val salida: OutputStream = context.contentResolver.openOutputStream(destino)
             ?: error("No se pudo abrir el destino")
         salida.use { out ->
             origen.inputStream().use { entrada -> entrada.copyTo(out) }

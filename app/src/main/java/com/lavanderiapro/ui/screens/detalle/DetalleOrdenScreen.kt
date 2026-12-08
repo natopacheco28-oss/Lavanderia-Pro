@@ -195,10 +195,10 @@ fun DetalleOrdenScreen(
                     FilaDato("Total", Moneda.formato(orden.total), destacado = true)
                     FilaDato("Pagado (anticipo)", Moneda.formato(orden.pagado), colorValor = BpSuccess)
                     FilaDato(
-                        etiqueta = if (orden.estado == EstadoOrden.CANCELADA) "Devuelto al cliente" else "Resta por cobrar",
-                        valor = if (orden.estado == EstadoOrden.CANCELADA) Moneda.formato(orden.pagado) else Moneda.formato(orden.saldo),
+                        etiqueta = "Resta por cobrar",
+                        valor = Moneda.formato(orden.saldo),
                         destacado = true,
-                        colorValor = if (orden.estado == EstadoOrden.CANCELADA) BpTextSecondary else MaterialTheme.colorScheme.primary,
+                        colorValor = MaterialTheme.colorScheme.primary,
                     )
                     Spacer(Modifier.height(8.dp))
                     when (orden.estado) {

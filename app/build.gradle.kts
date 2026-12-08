@@ -5,6 +5,14 @@ plugins {
     id("org.jetbrains.kotlin.plugin.serialization")
 }
 
+// Versión centralizada: se sube en cada modificación (V1.0.0 → V1.0.1 → …).
+val propiedadesVersion = java.util.Properties().apply {
+    val archivo = rootProject.file("version.properties")
+    if (archivo.exists()) archivo.inputStream().use { load(it) }
+}
+val versionLavanderia: String = propiedadesVersion.getProperty("versionName", "1.0.0")
+val codigoVersion: Int = propiedadesVersion.getProperty("versionCode", "1").toInt()
+
 android {
     namespace = "com.lavanderiapro"
     compileSdk = 35
@@ -13,8 +21,9 @@ android {
         applicationId = "com.lavanderiapro"
         minSdk = 23
         targetSdk = 35
-        versionCode = 2
-        versionName = "2.0"
+        versionCode = codigoVersion
+        versionName = versionLavanderia
+        setProperty("archivesBaseName", "LavanderiaPro-V$versionLavanderia")
     }
 
     buildTypes {

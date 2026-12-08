@@ -11,7 +11,11 @@ Android nativo con **Kotlin + Jetpack Compose (Material 3)** y el sistema de dis
 
 ## Descargar el APK
 
-Pestaña **Actions → Compilar APK → artefacto `LavanderiaPro-APK`**.
+Pestaña **Actions → Compilar APK → última ejecución verde → artefacto
+`Lavanderia Pro V1.0.0`** (el nombre sube con cada modificación: V1.0.1, V1.0.2…).
+
+La versión vive en `version.properties` (`versionName` y `versionCode`) y el APK
+sale con el nombre `LavanderiaPro-V1.0.0-debug.apk`.
 
 > ⚠️ El APK de este flujo usa firma de depuración. Antes de usarlo con datos reales
 > hay que configurar una firma fija (ver más abajo): si cambia la firma, Android

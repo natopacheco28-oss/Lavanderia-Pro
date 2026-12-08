@@ -1,9 +1,0 @@
-> Configure project :app
-e: file:///home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/build.gradle.kts:9:31: Unresolved reference: util
-FAILURE: Build failed with an exception.
-* What went wrong:
-Script compilation error:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights.
-> Get more help at https://help.gradle.org.

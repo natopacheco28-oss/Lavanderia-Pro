@@ -120,7 +120,7 @@ fun CajaScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         GraficoDona(
                             porciones = porciones,
-                            textoCentro = porciones.sumOf { it.valor }.toInt().toString(),
+                            textoCentro = porciones.fold(0f) { suma, porcion -> suma + porcion.valor }.toInt().toString(),
                             subtextoCentro = "órdenes",
                         )
                         Spacer(Modifier.padding(horizontal = 8.dp))

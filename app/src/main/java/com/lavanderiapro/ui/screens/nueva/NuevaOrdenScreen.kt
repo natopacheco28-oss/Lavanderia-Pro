@@ -65,7 +65,7 @@ import com.lavanderiapro.ui.util.DialogoConfirmacion
 fun NuevaOrdenScreen(
     alVolver: () -> Unit,
     alVerOrden: (Long) -> Unit,
-    alWhatsApp: (String) -> Unit,
+    alWhatsApp: (texto: String, telefono: String?) -> Unit,
     viewModel: NuevaOrdenViewModel = viewModel(),
 ) {
     val estado by viewModel.estado.collectAsStateWithLifecycle()
@@ -299,7 +299,7 @@ fun NuevaOrdenScreen(
                 TextButton(onClick = {
                     val texto = viewModel.textoWhatsApp()
                     viewModel.olvidarOrdenGuardada()
-                    if (texto.isNotBlank()) alWhatsApp(texto)
+                    if (texto.isNotBlank()) alWhatsApp(texto, null)
                 }) {
                     Text("Enviar por WhatsApp")
                 }

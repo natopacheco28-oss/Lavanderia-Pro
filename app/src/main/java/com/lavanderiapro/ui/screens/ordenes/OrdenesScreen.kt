@@ -162,13 +162,7 @@ private fun ChipFiltro(
         onClick = { alElegir(valor) },
         label = { Text(texto, style = MaterialTheme.typography.labelLarge) },
         shape = MaterialTheme.shapes.small,
-        leadingIcon = if (valor == FILTRO_PENDIENTES) {
-            { Icon(Icons.Rounded.HourglassEmpty, contentDescription = null, modifier = Modifier.size(18.dp)) }
-        } else if (valor == FILTRO_LISTAS) {
-            { Icon(Icons.Rounded.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp)) }
-        } else {
-            null
-        },
+        leadingIcon = iconoDeFiltro(valor),
         colors = FilterChipDefaults.filterChipColors(
             selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
             selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -180,4 +174,16 @@ private fun ChipFiltro(
             trailingIconColor = BpTextSecondary,
         ),
     )
+}
+
+/** Icono de acento para cada filtro; "Historial" no lleva icono. */
+@Composable
+private fun iconoDeFiltro(valor: String): (@Composable () -> Unit)? = when (valor) {
+    FILTRO_PENDIENTES -> {
+        { Icon(Icons.Rounded.HourglassEmpty, contentDescription = null, modifier = Modifier.size(18.dp)) }
+    }
+    FILTRO_LISTAS -> {
+        { Icon(Icons.Rounded.CheckCircle, contentDescription = null, modifier = Modifier.size(18.dp)) }
+    }
+    else -> null
 }

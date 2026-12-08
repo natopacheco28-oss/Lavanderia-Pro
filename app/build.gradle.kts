@@ -1,11 +1,11 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
     id("org.jetbrains.kotlin.plugin.serialization")
 }
-
-import java.util.Properties
 
 // Versión centralizada: se sube en cada modificación (V1.0.0 → V1.0.1 → …).
 val propiedadesVersion = Properties()

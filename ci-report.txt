@@ -1,8 +1,27 @@
 === ASSEMBLE ===
-BUILD SUCCESSFUL in 2m 51s
+BUILD SUCCESSFUL in 2m 39s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="rechazaValoresInvalidos" classname="com.lavanderiapro.MonedaTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="redondeaADosDecimales" classname="com.lavanderiapro.MonedaTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="formatoUsaMilesYCentavos" classname="com.lavanderiapro.MonedaTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="parseaPuntoYComaDecimal" classname="com.lavanderiapro.MonedaTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="etiquetaDePapelEsCorrecta" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="ningunaLinea_superaElAnchoDe58mm" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="ningunaLinea_superaElAnchoDe80mm" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="noSeCortanPalabrasAlAjustar" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="acentosYEnieSeConservanEnElTextoDelTicket" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="laLineaDeImportesQuedaAlineadaAlMargenDerecho" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="losInterruptoresOcultanDatos" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:testcase name="incluyeFolioTotalesYCliente" classname="com.lavanderiapro.TicketBuilderTest"
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml:    <failure message="java.lang.AssertionError" type="java.lang.AssertionError">java.lang.AssertionError
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.fail(Assert.java:87)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:42)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:53)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at com.lavanderiapro.TicketBuilderTest.acentosYEnieSeConservanEnElTextoDelTicket(TicketBuilderTest.kt:115)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 12 tests completed, 1 failed
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.

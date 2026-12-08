@@ -1,20 +1,31 @@
 === ASSEMBLE ===
-e: The daemon has terminated unexpectedly on startup attempt #1 with error code: 0. The daemon process output:
-    1. Kotlin compile daemon is ready
-e: The daemon has terminated unexpectedly on startup attempt #2 with error code: 0. The daemon process output:
-    1. Kotlin compile daemon is ready
-Problems may have occurred during auto-selection of GC. The preferred GC is Parallel GC.
-If the problems persist, try adding the JVM option to the Kotlin daemon JVM arguments: -XX:-UseParallelGC.
-GC auto-selection logic is disabled temporary for the next daemon startup.
-
-> Task :app:mergeExtDexDebug
---
-BUILD SUCCESSFUL in 3m 34s
+BUILD SUCCESSFUL in 2m 31s
 35 actionable tasks: 35 executed
 EXIT=0
 === TESTS ===
 --- TICKET GENERADO ---
-app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="rechazaValoresInvalidos" classname="com.lavanderiapro.MonedaTest"
+== /home/runner/work/Lavanderia-Pro/Lavanderia-Pro/app/build-ticket.txt
+             LAVANDERÍA EL PROGRESO
+ Av. Juárez 123, Col. Centro, Ignacio Zaragoza
+               Tel: 984 123 4567
+------------------------------------------------
+Folio: #42
+Fecha: 14/11/2023 22:13
+Cliente: María López Peña
+Tel cliente: 9841234567
+Estado: Pendiente
+------------------------------------------------
+3 kg Ropa por kilo  $75.00
+2 x Cobija  $120.00
+------------------------------------------------
+TOTAL                                    $195.00
+Pagado                                    $50.00
+Resta                                    $145.00
+------------------------------------------------
+Ropa no recogida en 30 días causa pérdida del
+anticipo.
+------------------------------------------------
+          ¡Gracias por su preferencia!app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="rechazaValoresInvalidos" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="redondeaADosDecimales" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="formatoUsaMilesYCentavos" classname="com.lavanderiapro.MonedaTest"
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.MonedaTest.xml:testcase name="parseaPuntoYComaDecimal" classname="com.lavanderiapro.MonedaTest"
@@ -30,12 +41,12 @@ app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTes
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.fail(Assert.java:87)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:42)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at org.junit.Assert.assertTrue(Assert.java:53)
-app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at com.lavanderiapro.TicketBuilderTest.acentosYEnieSeConservanEnElTextoDelTicket(TicketBuilderTest.kt:117)
+app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at com.lavanderiapro.TicketBuilderTest.acentosYEnieSeConservanEnElTextoDelTicket(TicketBuilderTest.kt:124)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 app/build/test-results/testDebugUnitTest/TEST-com.lavanderiapro.TicketBuilderTest.xml-	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 12 tests completed, 1 failed
 > Task :app:testDebugUnitTest FAILED
 FAILURE: Build failed with an exception.
 * What went wrong:
-BUILD FAILED in 21s
+BUILD FAILED in 16s
 EXIT=1
